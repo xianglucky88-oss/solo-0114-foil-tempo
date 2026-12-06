@@ -1,0 +1,14 @@
+{
+  "name": "foil-tempo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "start": "node tools/serve.js",
+    "workflow": "node tools/workflow.js"
+  }
+}

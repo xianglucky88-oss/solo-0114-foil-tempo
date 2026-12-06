@@ -1,0 +1,483 @@
+{
+  "project_shape": "frontend",
+  "name": "solo-0114-foil-tempo",
+  "modules": [
+    {
+      "id": "attack",
+      "path": "src/exchange/attack.js",
+      "entry_points": [
+        "prepareAttacks"
+      ],
+      "dependencies": [
+        "src/match/actions.js",
+        "src/exchange/tempo.js"
+      ]
+    },
+    {
+      "id": "contact",
+      "path": "src/exchange/contact.js",
+      "entry_points": [
+        "contact"
+      ],
+      "dependencies": [
+        "src/piste/target.js"
+      ]
+    },
+    {
+      "id": "parry",
+      "path": "src/exchange/parry.js",
+      "entry_points": [
+        "parry"
+      ],
+      "dependencies": [
+        "src/match/actions.js"
+      ]
+    },
+    {
+      "id": "priority",
+      "path": "src/exchange/priority.js",
+      "entry_points": [
+        "priority"
+      ],
+      "dependencies": [
+        "src/exchange/riposte.js"
+      ]
+    },
+    {
+      "id": "riposte",
+      "path": "src/exchange/riposte.js",
+      "entry_points": [
+        "riposteWindows",
+        "hasRiposte"
+      ],
+      "dependencies": [
+        "src/match/rules.js"
+      ]
+    },
+    {
+      "id": "tempo",
+      "path": "src/exchange/tempo.js",
+      "entry_points": [
+        "timing"
+      ],
+      "dependencies": [
+        "src/match/actions.js"
+      ]
+    },
+    {
+      "id": "actions",
+      "path": "src/match/actions.js",
+      "entry_points": [
+        "ACTIONS",
+        "action"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "energy",
+      "path": "src/match/energy.js",
+      "entry_points": [
+        "afford",
+        "energyAfter"
+      ],
+      "dependencies": [
+        "src/match/actions.js",
+        "src/match/rules.js"
+      ]
+    },
+    {
+      "id": "initial",
+      "path": "src/match/initial.js",
+      "entry_points": [
+        "initial"
+      ],
+      "dependencies": [
+        "src/match/rules.js",
+        "src/match/options.js"
+      ]
+    },
+    {
+      "id": "options",
+      "path": "src/match/options.js",
+      "entry_points": [
+        "options",
+        "intent"
+      ],
+      "dependencies": [
+        "src/match/actions.js"
+      ]
+    },
+    {
+      "id": "round",
+      "path": "src/match/round.js",
+      "entry_points": [
+        "round"
+      ],
+      "dependencies": [
+        "src/match/rules.js",
+        "src/match/options.js",
+        "src/match/energy.js",
+        "src/piste/movement.js",
+        "src/piste/target.js",
+        "src/exchange/attack.js",
+        "src/exchange/parry.js",
+        "src/exchange/contact.js",
+        "src/exchange/priority.js",
+        "src/exchange/riposte.js",
+        "src/official/officiate.js",
+        "src/official/score.js"
+      ]
+    },
+    {
+      "id": "rules",
+      "path": "src/match/rules.js",
+      "entry_points": [
+        "PISTE",
+        "CENTER",
+        "MAX_ENERGY",
+        "RIPOSTE_TICKS",
+        "LOCK_TICKS",
+        "SIDES",
+        "TOUCH"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "clock",
+      "path": "src/official/clock.js",
+      "entry_points": [
+        "clock"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "lights",
+      "path": "src/official/lights.js",
+      "entry_points": [
+        "lockLights"
+      ],
+      "dependencies": [
+        "src/match/rules.js"
+      ]
+    },
+    {
+      "id": "officiate",
+      "path": "src/official/officiate.js",
+      "entry_points": [
+        "officiate"
+      ],
+      "dependencies": [
+        "src/official/lights.js"
+      ]
+    },
+    {
+      "id": "score",
+      "path": "src/official/score.js",
+      "entry_points": [
+        "scoreAfter"
+      ],
+      "dependencies": [
+        "src/official/clock.js"
+      ]
+    },
+    {
+      "id": "movement",
+      "path": "src/piste/movement.js",
+      "entry_points": [
+        "move"
+      ],
+      "dependencies": [
+        "src/match/actions.js",
+        "src/match/rules.js"
+      ]
+    },
+    {
+      "id": "target",
+      "path": "src/piste/target.js",
+      "entry_points": [
+        "targetAt",
+        "onTarget"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "advance",
+      "path": "src/training/advance.js",
+      "entry_points": [
+        "advance"
+      ],
+      "dependencies": [
+        "src/match/round.js",
+        "src/training/opponent.js"
+      ]
+    },
+    {
+      "id": "opponent",
+      "path": "src/training/opponent.js",
+      "entry_points": [
+        "opponent"
+      ],
+      "dependencies": [
+        "src/training/rng.js"
+      ]
+    },
+    {
+      "id": "rng",
+      "path": "src/training/rng.js",
+      "entry_points": [
+        "sample"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "transcript",
+      "path": "src/training/transcript.js",
+      "entry_points": [
+        "replay"
+      ],
+      "dependencies": [
+        "src/match/initial.js",
+        "src/training/advance.js"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "approach",
+      "name": "前进试探",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/piste/movement.js` 的 move",
+        "查看 `src/exchange/tempo.js` 的 timing",
+        "查看 `src/match/round.js` 的 round",
+        "查看 `src/official/clock.js` 的 clock"
+      ],
+      "module_ids": [
+        "movement",
+        "tempo",
+        "round",
+        "clock"
+      ],
+      "success": "对向移动后时钟进入下一拍",
+      "failure": "单方动作不应使对手跨过最小站距",
+      "verification": "npm run workflow -- approach"
+    },
+    {
+      "id": "distance",
+      "name": "刺击距离",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/attack.js` 的 prepareAttacks",
+        "查看 `src/exchange/contact.js` 的 contact",
+        "查看 `src/piste/target.js` 的 targetAt",
+        "查看 `src/official/officiate.js` 的 officiate"
+      ],
+      "module_ids": [
+        "attack",
+        "contact",
+        "target",
+        "officiate"
+      ],
+      "success": "远距离刺击继续交锋",
+      "failure": "超距剑尖被登记为灯",
+      "verification": "npm run workflow -- distance"
+    },
+    {
+      "id": "single",
+      "name": "单灯取分",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/contact.js` 的 contact",
+        "查看 `src/official/lights.js` 的 lockLights",
+        "查看 `src/official/score.js` 的 scoreAfter",
+        "查看 `src/official/officiate.js` 的 officiate"
+      ],
+      "module_ids": [
+        "contact",
+        "lights",
+        "score",
+        "officiate"
+      ],
+      "success": "有效刺击给命中方一分",
+      "failure": "命中非有效面加分",
+      "verification": "npm run workflow -- single"
+    },
+    {
+      "id": "invalid",
+      "name": "同时无剑权",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/priority.js` 的 priority",
+        "查看 `src/official/lights.js` 的 lockLights",
+        "查看 `src/official/score.js` 的 scoreAfter",
+        "查看 `src/official/officiate.js` 的 officiate"
+      ],
+      "module_ids": [
+        "priority",
+        "lights",
+        "score",
+        "officiate"
+      ],
+      "success": "双方同拍双灯维持原分",
+      "failure": "按数组顺序给一方分",
+      "verification": "npm run workflow -- invalid"
+    },
+    {
+      "id": "double",
+      "name": "优先方取分",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/attack.js` 的 prepareAttacks",
+        "查看 `src/exchange/tempo.js` 的 timing",
+        "查看 `src/exchange/priority.js` 的 priority",
+        "查看 `src/official/officiate.js` 的 officiate"
+      ],
+      "module_ids": [
+        "attack",
+        "tempo",
+        "priority",
+        "officiate"
+      ],
+      "success": "两灯仍由既有优先权判胜",
+      "failure": "把同时亮灯当双方加分",
+      "verification": "npm run workflow -- double"
+    },
+    {
+      "id": "parry",
+      "name": "有效格挡",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/parry.js` 的 parry",
+        "查看 `src/exchange/contact.js` 的 contact",
+        "查看 `src/exchange/riposte.js` 的 riposteWindows",
+        "查看 `src/match/round.js` 的 round"
+      ],
+      "module_ids": [
+        "parry",
+        "contact",
+        "riposte",
+        "round"
+      ],
+      "success": "移除受挡触击并给还击机会",
+      "failure": "只挡显示灯却保留命中",
+      "verification": "npm run workflow -- parry"
+    },
+    {
+      "id": "riposte",
+      "name": "窗口内还击",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/exchange/parry.js` 的 parry",
+        "查看 `src/exchange/riposte.js` 的 riposteWindows",
+        "查看 `src/exchange/priority.js` 的 priority",
+        "查看 `src/official/officiate.js` 的 officiate"
+      ],
+      "module_ids": [
+        "parry",
+        "riposte",
+        "priority",
+        "officiate"
+      ],
+      "success": "紧随格挡的还击取得双灯剑权",
+      "failure": "过期或失配线路借用剑权",
+      "verification": "npm run workflow -- riposte"
+    },
+    {
+      "id": "boundary",
+      "name": "边线判罚",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/piste/movement.js` 的 move",
+        "查看 `src/official/clock.js` 的 clock",
+        "查看 `src/official/officiate.js` 的 officiate",
+        "查看 `src/official/score.js` 的 scoreAfter"
+      ],
+      "module_ids": [
+        "movement",
+        "clock",
+        "officiate",
+        "score"
+      ],
+      "success": "退越端线给对手一分",
+      "failure": "移动截断后丢失出界事实",
+      "verification": "npm run workflow -- boundary"
+    },
+    {
+      "id": "stamina",
+      "name": "体力不足动作",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/match/energy.js` 的 afford",
+        "查看 `src/match/actions.js` 的 ACTIONS",
+        "查看 `src/match/round.js` 的 round",
+        "查看 `src/piste/movement.js` 的 move"
+      ],
+      "module_ids": [
+        "energy",
+        "actions",
+        "round",
+        "movement"
+      ],
+      "success": "拒绝不可负担的动作，恢复动作按规则回补体力",
+      "failure": "扣到负体力或继续消耗位移",
+      "verification": "npm run workflow -- stamina"
+    },
+    {
+      "id": "finish",
+      "name": "到时停局",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/official/clock.js` 的 clock",
+        "查看 `src/match/round.js` 的 round",
+        "查看 `src/official/score.js` 的 scoreAfter",
+        "查看 `src/training/transcript.js` 的 replay"
+      ],
+      "module_ids": [
+        "clock",
+        "round",
+        "score",
+        "transcript"
+      ],
+      "success": "到时锁定本场战果",
+      "failure": "终局之后仍接受录像动作",
+      "verification": "npm run workflow -- finish"
+    },
+    {
+      "id": "replay",
+      "name": "录像重放",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/match/initial.js` 的 initial",
+        "查看 `src/training/opponent.js` 的 opponent",
+        "查看 `src/training/rng.js` 的 sample",
+        "查看 `src/training/advance.js` 的 advance",
+        "查看 `src/training/transcript.js` 的 replay"
+      ],
+      "module_ids": [
+        "initial",
+        "opponent",
+        "rng",
+        "advance",
+        "transcript"
+      ],
+      "success": "相同回合输入重放成相同分数",
+      "failure": "随机采样依赖宿主或当前选择",
+      "verification": "npm run workflow -- replay"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "policy_rules",
+      "time_semantics",
+      "state_machine",
+      "ranking_reorder",
+      "snapshot_consistency",
+      "resource_lifecycle",
+      "error_propagation",
+      "capacity",
+      "lineage",
+      "export_freeze",
+      "versioning_audit"
+    ]
+  }
+}

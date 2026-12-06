@@ -1,0 +1,57 @@
+{
+  "language": "JavaScript (ES Modules)",
+  "runtime": "Node.js 22+ and a modern browser",
+  "project_shape": "frontend",
+  "source_extensions": [
+    ".js"
+  ],
+  "build_command": "npm run build",
+  "start_command": "npm start",
+  "testing": "deferred",
+  "workflow_checks": [
+    {
+      "workflow_id": "approach",
+      "command": "npm run workflow -- approach"
+    },
+    {
+      "workflow_id": "distance",
+      "command": "npm run workflow -- distance"
+    },
+    {
+      "workflow_id": "single",
+      "command": "npm run workflow -- single"
+    },
+    {
+      "workflow_id": "invalid",
+      "command": "npm run workflow -- invalid"
+    },
+    {
+      "workflow_id": "double",
+      "command": "npm run workflow -- double"
+    },
+    {
+      "workflow_id": "parry",
+      "command": "npm run workflow -- parry"
+    },
+    {
+      "workflow_id": "riposte",
+      "command": "npm run workflow -- riposte"
+    },
+    {
+      "workflow_id": "boundary",
+      "command": "npm run workflow -- boundary"
+    },
+    {
+      "workflow_id": "stamina",
+      "command": "npm run workflow -- stamina"
+    },
+    {
+      "workflow_id": "finish",
+      "command": "npm run workflow -- finish"
+    },
+    {
+      "workflow_id": "replay",
+      "command": "npm run workflow -- replay"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+:root { --page: #162432; --surface: #203346; --text: #eff7fc; --accent: #a5dfec; --on-accent: #172533; --border: #567086; --error: #ffadb1; --focus: #b6edfc; }
+#scoreboard { display: flex; justify-content: space-between; gap: 14px; font-size: clamp(18px, 4vw, 30px); margin: 22px 0 10px; }
+#piste { position: relative; height: 84px; margin: 20px 24px 12px; border-block: 3px solid #7896aa; background: repeating-linear-gradient(90deg,#3d5567 0 1px,transparent 1px calc(100% / 14)); }
+.fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; }
+.fencer.self { background: #a5dfec; }.fencer.rival { background: #ffd294; }
+#verdict { margin: 10px 0 0; text-align: center; min-height: 26px; }
