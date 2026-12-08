@@ -5,9 +5,12 @@ export function drawPiste(state) {
   const nodes = positions.map((point, side) => {
     const token = element('span', side === 0 ? '我' : '对', { class: `fencer ${side === 0 ? 'self' : 'rival'}` });
     token.style.left = `${point / PISTE * 100}%`;
-    token.title = `剑道位置 ${point}`;
+    const direction = state.facing?.[side] === -1 ? '朝左（新端方向）' : '朝右';
+    token.title = `剑道位置 ${point}，${side === 0 ? '我方' : '对手'}${direction}`;
     return token;
   });
   field('piste').replaceChildren(...nodes);
+  const orientation = state.facing ? `我方${state.facing[0] === -1 ? '在右端、朝左' : '在左端、朝右'}；对手相反` : '';
   field('verdict').textContent = state.last?.reason ?? '准备交锋';
+  if (orientation) field('verdict').title = orientation;
 }

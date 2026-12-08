@@ -2,6 +2,14 @@
 <header><h1>剑道时机</h1><p>选择步法与剑线，和训练对手逐拍交锋。</p></header>
 <section id="scoreboard" aria-label="比分"></section><section class="piste panel" aria-label="剑道"><div id="piste"></div><p id="verdict"></p></section>
 <div class="controls"><label>剑线 <select id="line"><option value="high">高线</option><option value="low">低线</option></select></label><div id="actions" class="controls" aria-label="动作"></div></div>
+<section class="panel break-panel" aria-label="换端休息">
+  <h2>换端休息</h2>
+  <div class="controls">
+    <button id="take-break" type="button" class="break-button">在当前停点休息并换端</button>
+    <button id="resume-break" type="button" class="primary" hidden>继续交锋（只换端一次）</button>
+    <span id="break-status" class="break-status" aria-live="polite">本局没有换端休息工单</span>
+  </div>
+</section>
 <p id="notice" role="status"></p>
-<section class="panel"><h2>交锋记录</h2><div class="controls"><button id="new">重新开场</button><button id="demo">演示录像</button><label>载入录像 <input id="upload" type="file" accept=".json,application/json"></label><button id="save">下载录像</button></div><div id="log" class="scroll"></div></section>
+<section class="panel"><h2>交锋记录</h2><div class="controls"><button id="new">重新开场</button><button id="demo">演示录像</button><button id="demo-break">换端休息示例</button><label>载入录像 <input id="upload" type="file" accept=".json,application/json"></label><button id="save">下载录像</button></div><div id="log" class="scroll"></div></section>
 </main><script type="module" src="/web/app.js"></script></html>

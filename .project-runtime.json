@@ -52,6 +52,18 @@
     {
       "workflow_id": "replay",
       "command": "npm run workflow -- replay"
+    },
+    {
+      "workflow_id": "breaks",
+      "command": "npm run workflow -- breaks"
+    },
+    {
+      "workflow_id": "breakReplay",
+      "command": "npm run workflow -- breakReplay"
+    },
+    {
+      "workflow_id": "breakSettlement",
+      "command": "npm run workflow -- breakSettlement"
     }
   ]
 }

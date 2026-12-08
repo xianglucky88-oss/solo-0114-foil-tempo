@@ -104,7 +104,23 @@
         "intent"
       ],
       "dependencies": [
-        "src/match/actions.js"
+        "src/match/actions.js",
+        "src/match/breaks.js"
+      ]
+    },
+    {
+      "id": "breaks",
+      "path": "src/match/breaks.js",
+      "entry_points": [
+        "normalizeBreakPlan",
+        "findBreakSchedule",
+        "breakStatus",
+        "beginBreak",
+        "resumeBreak",
+        "applyBreakDecision"
+      ],
+      "dependencies": [
+        "src/match/rules.js"
       ]
     },
     {
@@ -125,7 +141,8 @@
         "src/exchange/priority.js",
         "src/exchange/riposte.js",
         "src/official/officiate.js",
-        "src/official/score.js"
+        "src/official/score.js",
+        "src/match/breaks.js"
       ]
     },
     {
@@ -463,6 +480,64 @@
       "success": "相同回合输入重放成相同分数",
       "failure": "随机采样依赖宿主或当前选择",
       "verification": "npm run workflow -- replay"
+    },
+    {
+      "id": "breaks",
+      "name": "换端休息排程",
+      "entry": "工单约束经 src/match/breaks.js 排程，并由 round/advance 的停点门禁复核",
+      "steps": [
+        "查看 `src/match/breaks.js` 的 normalizeBreakPlan 与 findBreakSchedule",
+        "查看 `src/match/initial.js` 的开局可行性确认",
+        "查看 `src/match/round.js` 的必停点门禁",
+        "查看 `src/demo/checks.js` 的 breaks"
+      ],
+      "module_ids": [
+        "breaks",
+        "options",
+        "initial",
+        "round"
+      ],
+      "success": "无解工单开场即报错；动态停点只接受仍可排完的选择；最后机会强制休息",
+      "failure": "允许无解工单开场、选择不可收尾停点，或跳过最后停点继续交锋",
+      "verification": "npm run workflow -- breaks"
+    },
+    {
+      "id": "breakReplay",
+      "name": "换端录像沿用",
+      "entry": "含 breaks 决定的 JSON 录像经 replay 重放并继续",
+      "steps": [
+        "查看 `src/training/transcript.js` 的 replay",
+        "查看 `src/match/breaks.js` 的 applyBreakDecision 与 resumeBreak",
+        "查看 `src/training/advance.js` 的休息期不推进"
+      ],
+      "module_ids": [
+        "transcript",
+        "breaks",
+        "advance"
+      ],
+      "success": "重开录像后保留休息决定、换端朝向和新端位置，并可继续下一拍打",
+      "failure": "重放丢失休息决定、重复换端或保留旧威胁与还击权",
+      "verification": "npm run workflow -- breakReplay"
+    },
+    {
+      "id": "breakSettlement",
+      "name": "停拍先结算",
+      "entry": "到达停点的交锋拍先按换端前方向裁决，再执行休息",
+      "steps": [
+        "查看 `src/match/round.js` 的裁决顺序",
+        "查看 `src/piste/movement.js` 的实际朝向与出界",
+        "查看 `src/match/breaks.js` 的 beginBreak/resumeBreak"
+      ],
+      "module_ids": [
+        "round",
+        "movement",
+        "breaks",
+        "officiate",
+        "score"
+      ],
+      "success": "停点拍的出界、计分和终局按原方向先结算；终局后休息安排终止",
+      "failure": "先换端再裁停点、终局后仍开始休息，或换端后边界方向仍按旧坐标",
+      "verification": "npm run workflow -- breakSettlement"
     }
   ],
   "complexity": {

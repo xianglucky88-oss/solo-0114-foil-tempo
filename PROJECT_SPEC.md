@@ -6,9 +6,9 @@
 
 ## 输入与输出
 
-录像 JSON 包含 `version: 1`、`config: {seed, ticks, goal}` 和 `moves: [{kind, line}]`。动作键和目标线由 `src/match/actions.js` 与 `src/match/options.js` 定义。
+录像 JSON 包含 `version: 1`、`config: {seed, ticks, goal}` 和 `moves: [{kind, line}]`。动作键和目标线由 `src/match/actions.js` 与 `src/match/options.js` 定义。换端休息工单可放在 `config.breaks`，已作出的休息决定可记录在顶层 `breaks`，进行中的休息可记录为 `activeBreak`。
 
-同一录像重放出相同位置、灯与终局结果。保存的 JSON 记录原始选择。
+同一录像重放出相同位置、灯与终局结果。保存的 JSON 记录原始选择；重放换端录像后沿用休息决定并可继续比赛。
 
 ## 领域规则
 
@@ -39,7 +39,8 @@
 | `src/match/energy.js` | afford, energyAfter | actions, rules |
 | `src/match/initial.js` | initial | rules, options |
 | `src/match/options.js` | options, intent | actions |
-| `src/match/round.js` | round | rules, options, energy, movement, target, attack, parry, contact, priority, riposte, officiate, score |
+| `src/match/breaks.js` | normalizeBreakPlan, findBreakSchedule, breakStatus, beginBreak, resumeBreak, applyBreakDecision | rules |
+| `src/match/round.js` | round | rules, options, energy, movement, target, attack, parry, contact, priority, riposte, officiate, score, breaks |
 | `src/match/rules.js` | PISTE, CENTER, MAX_ENERGY, RIPOSTE_TICKS, LOCK_TICKS, SIDES, TOUCH | 领域基础计算 |
 | `src/official/clock.js` | clock | 领域基础计算 |
 | `src/official/lights.js` | lockLights | rules |
@@ -67,5 +68,8 @@
 | 体力不足动作 | 拒绝不可负担的动作，恢复动作按规则回补体力 | 扣到负体力或继续消耗位移 | `stamina` |
 | 到时停局 | 到时锁定本场战果 | 终局之后仍接受录像动作 | `finish` |
 | 录像重放 | 相同回合输入重放成相同分数 | 随机采样依赖宿主或当前选择 | `replay` |
+| 换端休息排程 | 开局确认完整排程；当前停点只接受仍可收尾的选择；最后机会强制休息 | 允许无解工单开场，或跳过必停点后仍继续交锋 | `breaks` |
+| 休息换端与录像沿用 | 休息中不推进；继续只换端一次并清状态；重放已作决定 | 比分体力被交换、旧还击权保留或换端方向仍按旧坐标裁决 | `breakReplay` |
+| 停拍先结算 | 停点拍先按原方向裁决并计分/终局，再进入休息 | 先换端再裁决停点，或终局后仍安排休息 | `breakSettlement` |
 
 工作流由 `npm run workflow -- <检查标识>` 执行。上述命令核对随仓样例的领域行为。完整测试套件暂缓。

@@ -4,3 +4,9 @@
 .fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; }
 .fencer.self { background: #a5dfec; }.fencer.rival { background: #ffd294; }
 #verdict { margin: 10px 0 0; text-align: center; min-height: 26px; }
+.break-panel { margin: 14px 0; }
+.break-status { color: var(--text); opacity: .92; font-size: .94rem; }
+.break-status.required { color: var(--error); font-weight: 700; }
+.break-button { border-color: var(--accent); color: var(--accent); }
+.break-event td { color: var(--accent); font-weight: 650; }
+.orientation-tag { font-size: .82em; opacity: .85; margin-left: .4rem; }
