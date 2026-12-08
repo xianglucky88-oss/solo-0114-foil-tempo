@@ -4,3 +4,9 @@
 .fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; }
 .fencer.self { background: #a5dfec; }.fencer.rival { background: #ffd294; }
 #verdict { margin: 10px 0 0; text-align: center; min-height: 26px; }
+#cards { margin-top: 16px; }
+.card-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.card-row strong { min-width: 72px; }
+.card { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); background: #2b4257; color: var(--text); }
+button.card.chosen, span.card.chosen { background: var(--accent); color: var(--on-accent); border-color: transparent; font-weight: 700; }
+span.card.suppressed { opacity: .45; text-decoration: line-through; }

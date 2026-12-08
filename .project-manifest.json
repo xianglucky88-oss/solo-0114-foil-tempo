@@ -82,7 +82,8 @@
       ],
       "dependencies": [
         "src/match/actions.js",
-        "src/match/rules.js"
+        "src/match/rules.js",
+        "src/card/effects.js"
       ]
     },
     {
@@ -93,7 +94,8 @@
       ],
       "dependencies": [
         "src/match/rules.js",
-        "src/match/options.js"
+        "src/match/options.js",
+        "src/card/rules.js"
       ]
     },
     {
@@ -125,7 +127,8 @@
         "src/exchange/priority.js",
         "src/exchange/riposte.js",
         "src/official/officiate.js",
-        "src/official/score.js"
+        "src/official/score.js",
+        "src/card/state.js"
       ]
     },
     {
@@ -204,11 +207,14 @@
       "id": "advance",
       "path": "src/training/advance.js",
       "entry_points": [
-        "advance"
+        "advance",
+        "resolveIntermission"
       ],
       "dependencies": [
         "src/match/round.js",
-        "src/training/opponent.js"
+        "src/training/opponent.js",
+        "src/card/state.js",
+        "src/card/deck.js"
       ]
     },
     {
@@ -218,7 +224,9 @@
         "opponent"
       ],
       "dependencies": [
-        "src/training/rng.js"
+        "src/training/rng.js",
+        "src/card/state.js",
+        "src/card/effects.js"
       ]
     },
     {
@@ -238,6 +246,65 @@
       "dependencies": [
         "src/match/initial.js",
         "src/training/advance.js"
+      ]
+    },
+    {
+      "id": "card-rules",
+      "path": "src/card/rules.js",
+      "entry_points": [
+        "DEFAULT_WORK_ORDER",
+        "workOrder"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "card-deck",
+      "path": "src/card/deck.js",
+      "entry_points": [
+        "dealHands",
+        "autoPick"
+      ],
+      "dependencies": [
+        "src/training/rng.js",
+        "src/card/rules.js"
+      ]
+    },
+    {
+      "id": "card-select",
+      "path": "src/card/select.js",
+      "entry_points": [
+        "bestSet"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "card-effects",
+      "path": "src/card/effects.js",
+      "entry_points": [
+        "effectiveCap",
+        "recoveryGain",
+        "actionCost"
+      ],
+      "dependencies": [
+        "src/match/rules.js",
+        "src/match/actions.js"
+      ]
+    },
+    {
+      "id": "card-state",
+      "path": "src/card/state.js",
+      "entry_points": [
+        "activeCards",
+        "ageTick",
+        "applyCapClamp",
+        "openIntermission",
+        "confirmCard",
+        "commitIntermission"
+      ],
+      "dependencies": [
+        "src/card/select.js",
+        "src/card/deck.js",
+        "src/card/effects.js"
       ]
     }
   ],
@@ -463,6 +530,84 @@
       "success": "相同回合输入重放成相同分数",
       "failure": "随机采样依赖宿主或当前选择",
       "verification": "npm run workflow -- replay"
+    },
+    {
+      "id": "cardselect",
+      "name": "选组决胜",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/card/select.js` 的 bestSet",
+        "查看 `src/card/rules.js` 的 workOrder"
+      ],
+      "module_ids": [
+        "card-select",
+        "card-rules"
+      ],
+      "success": "可并存组合取总效力分最高，同分按最小编号字典序",
+      "failure": "冲突对同时生效或同分按数组顺序",
+      "verification": "npm run workflow -- cardselect"
+    },
+    {
+      "id": "intermission",
+      "name": "局间确认",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/card/state.js` 的 openIntermission、confirmCard、commitIntermission",
+        "查看 `src/card/deck.js` 的 dealHands"
+      ],
+      "module_ids": [
+        "card-state",
+        "card-deck"
+      ],
+      "success": "得分停表后双方各确认一张，齐全才入场",
+      "failure": "确认未齐就消耗比赛拍或寿命",
+      "verification": "npm run workflow -- intermission"
+    },
+    {
+      "id": "suppression",
+      "name": "压下老化",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/card/state.js` 的 ageTick、activeCards"
+      ],
+      "module_ids": [
+        "card-state"
+      ],
+      "success": "被压下的卡照常老化，冲突解除且有余期重新生效",
+      "failure": "压下卡冻结寿命或到期后仍占位",
+      "verification": "npm run workflow -- suppression"
+    },
+    {
+      "id": "cardenergy",
+      "name": "卡面体力",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/card/effects.js` 的 effectiveCap、actionCost、recoveryGain",
+        "查看 `src/match/energy.js` 的 energyAfter、clampToCap"
+      ],
+      "module_ids": [
+        "card-effects",
+        "energy"
+      ],
+      "success": "上限取最低立即截断，增量叠加不为负，整备零支出",
+      "failure": "扣到负体力或上限回升返还体力",
+      "verification": "npm run workflow -- cardenergy"
+    },
+    {
+      "id": "cardreplay",
+      "name": "卡牌重放",
+      "entry": "页面的当前输入或内置示例，经同一生产入口复核",
+      "steps": [
+        "查看 `src/training/transcript.js` 的 replay",
+        "查看 `src/training/advance.js` 的 resolveIntermission"
+      ],
+      "module_ids": [
+        "transcript",
+        "advance"
+      ],
+      "success": "录像复现生效卡、体力变化与确认记录",
+      "failure": "重放的卡组或体力与原局不一致",
+      "verification": "npm run workflow -- cardreplay"
     }
   ],
   "complexity": {

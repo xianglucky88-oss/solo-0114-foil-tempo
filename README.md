@@ -17,9 +17,13 @@ npm start
 
 选择剑线和动作。动作结算后在剑道、记分板和回合记录查看结果。可导入示例，从 JSON 录像重放整局。
 
-录像 JSON 包含 `version: 1`、`config: {seed, ticks, goal}` 和 `moves: [{kind, line}]`。动作键和目标线由 `src/match/actions.js` 与 `src/match/options.js` 定义。
+录像 JSON 包含 `version: 1`、`config: {seed, ticks, goal}` 和 `moves: [{kind, line}]`。动作键和目标线由 `src/match/actions.js` 与 `src/match/options.js` 定义。录像可携带 `workOrder`（卡表与冲突对）和 `confirmations`（各局间确认的卡编号）。
 
-同一录像重放出相同位置、灯与终局结果。保存的 JSON 记录原始选择。
+同一录像重放出相同位置、灯、终局结果、实际生效的卡与体力变化。保存的 JSON 记录原始选择。
+
+## 局间效果卡
+
+非终局正式得分后进入局间：双方各从种子派生的候选卡确认一张，齐全后一起入场。卡有唯一编号、效力分、按实际交锋拍计算的寿命与体力效果；工单中的冲突卡对不能同时生效，每拍自动选总效力分最高的可并存组合，同分按最小编号字典序决胜。被压下的卡照常老化，冲突解除且有余期即重新生效。上限取最低并立即截断，恢复与支出增量叠加且不为负，整备支出恒为零。
 
 ## 验证
 

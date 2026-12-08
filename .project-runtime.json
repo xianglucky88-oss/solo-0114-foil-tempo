@@ -52,6 +52,26 @@
     {
       "workflow_id": "replay",
       "command": "npm run workflow -- replay"
+    },
+    {
+      "workflow_id": "cardselect",
+      "command": "npm run workflow -- cardselect"
+    },
+    {
+      "workflow_id": "intermission",
+      "command": "npm run workflow -- intermission"
+    },
+    {
+      "workflow_id": "suppression",
+      "command": "npm run workflow -- suppression"
+    },
+    {
+      "workflow_id": "cardenergy",
+      "command": "npm run workflow -- cardenergy"
+    },
+    {
+      "workflow_id": "cardreplay",
+      "command": "npm run workflow -- cardreplay"
     }
   ]
 }
