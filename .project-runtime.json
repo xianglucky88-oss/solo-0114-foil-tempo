@@ -52,6 +52,74 @@
     {
       "workflow_id": "replay",
       "command": "npm run workflow -- replay"
+    },
+    {
+      "workflow_id": "certClean",
+      "command": "npm run workflow -- certClean"
+    },
+    {
+      "workflow_id": "certOpen",
+      "command": "npm run workflow -- certOpen"
+    },
+    {
+      "workflow_id": "certCrossTalk",
+      "command": "npm run workflow -- certCrossTalk"
+    },
+    {
+      "workflow_id": "certAmbiguousDelay",
+      "command": "npm run workflow -- certAmbiguousDelay"
+    },
+    {
+      "workflow_id": "certIncompleteAcceptance",
+      "command": "npm run workflow -- certIncompleteAcceptance"
+    },
+    {
+      "workflow_id": "certUnobserved",
+      "command": "npm run workflow -- certUnobserved"
+    },
+    {
+      "workflow_id": "certCorrect",
+      "command": "npm run workflow -- certCorrect"
+    },
+    {
+      "workflow_id": "certReissue",
+      "command": "npm run workflow -- certReissue"
+    },
+    {
+      "workflow_id": "boutRejectUncertified",
+      "command": "npm run workflow -- boutRejectUncertified"
+    },
+    {
+      "workflow_id": "boutCertifiedScore",
+      "command": "npm run workflow -- boutCertifiedScore"
+    },
+    {
+      "workflow_id": "boutAmbiguousConsistent",
+      "command": "npm run workflow -- boutAmbiguousConsistent"
+    },
+    {
+      "workflow_id": "boutFreezeOnDisagree",
+      "command": "npm run workflow -- boutFreezeOnDisagree"
+    },
+    {
+      "workflow_id": "boutResolveFrozen",
+      "command": "npm run workflow -- boutResolveFrozen"
+    },
+    {
+      "workflow_id": "boutLightOwnership",
+      "command": "npm run workflow -- boutLightOwnership"
+    },
+    {
+      "workflow_id": "boutReplayPending",
+      "command": "npm run workflow -- boutReplayPending"
+    },
+    {
+      "workflow_id": "boutReplaySettled",
+      "command": "npm run workflow -- boutReplaySettled"
+    },
+    {
+      "workflow_id": "boutReplayWithReissued",
+      "command": "npm run workflow -- boutReplayWithReissued"
     }
   ]
 }

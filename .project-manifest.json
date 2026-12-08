@@ -239,6 +239,80 @@
         "src/match/initial.js",
         "src/training/advance.js"
       ]
+    },
+    {
+      "id": "certify-model",
+      "path": "src/certify/model.js",
+      "entry_points": ["PLATES", "LIGHTS", "contactPlate", "beatsToTicks", "DMAX_TICKS"],
+      "dependencies": []
+    },
+    {
+      "id": "certify-trial",
+      "path": "src/certify/trial.js",
+      "entry_points": ["normalizeTrial", "normalizeExplanation", "explainsRecord", "singlePressOf"],
+      "dependencies": ["src/certify/model.js"]
+    },
+    {
+      "id": "certify-solver",
+      "path": "src/certify/solver.js",
+      "entry_points": ["solveExplanations"],
+      "dependencies": ["src/certify/model.js", "src/certify/trial.js"]
+    },
+    {
+      "id": "certify-classify",
+      "path": "src/certify/classify.js",
+      "entry_points": ["classify", "plateMayDriveLight"],
+      "dependencies": ["src/certify/model.js"]
+    },
+    {
+      "id": "certify-acceptance",
+      "path": "src/certify/acceptance.js",
+      "entry_points": ["independentAcceptance"],
+      "dependencies": ["src/certify/model.js", "src/certify/trial.js"]
+    },
+    {
+      "id": "certify",
+      "path": "src/certify/certify.js",
+      "entry_points": ["certify", "correctEvidence"],
+      "dependencies": [
+        "src/certify/model.js",
+        "src/certify/trial.js",
+        "src/certify/solver.js",
+        "src/certify/classify.js",
+        "src/certify/acceptance.js"
+      ]
+    },
+    {
+      "id": "certify-adjudicate",
+      "path": "src/certify/adjudicate.js",
+      "entry_points": ["lightWindowReport", "lockedContactsUnder"],
+      "dependencies": ["src/certify/model.js", "src/match/rules.js"]
+    },
+    {
+      "id": "certify-bout",
+      "path": "src/certify/bout.js",
+      "entry_points": ["certifiedBeat", "resolveFrozen"],
+      "dependencies": [
+        "src/match/rules.js",
+        "src/match/options.js",
+        "src/match/energy.js",
+        "src/piste/movement.js",
+        "src/piste/target.js",
+        "src/exchange/attack.js",
+        "src/exchange/parry.js",
+        "src/exchange/contact.js",
+        "src/exchange/priority.js",
+        "src/exchange/riposte.js",
+        "src/official/officiate.js",
+        "src/official/score.js",
+        "src/certify/adjudicate.js"
+      ]
+    },
+    {
+      "id": "certify-replay",
+      "path": "src/certify/replay.js",
+      "entry_points": ["createCertifiedBout", "playBeat", "settlePending", "replayCertified"],
+      "dependencies": ["src/match/initial.js", "src/certify/bout.js"]
     }
   ],
   "workflows": [

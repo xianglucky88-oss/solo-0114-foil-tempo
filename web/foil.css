@@ -4,3 +4,5 @@
 .fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; }
 .fencer.self { background: #a5dfec; }.fencer.rival { background: #ffd294; }
 #verdict { margin: 10px 0 0; text-align: center; min-height: 26px; }
+#cert-demo { flex-wrap: wrap; }
+#cert-demo button { margin: 4px; }

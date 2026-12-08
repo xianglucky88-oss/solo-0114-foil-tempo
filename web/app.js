@@ -9,6 +9,7 @@ import { showBout } from '../src/demo/scenarios.js';
 import { drawPiste } from './view/piste.js';
 import { drawScoreboard } from './view/scoreboard.js';
 import { drawRecord } from './view/record.js';
+import { mountCertifiedDemo } from './cert-app.js';
 
 const fresh = () => ({ version: 1, config: { seed: 73, ticks: 36, goal: 5 }, moves: [] });
 let bout;
@@ -42,3 +43,4 @@ field('demo').onclick = () => apply(showBout, '已载入演示录像');
 field('upload').onchange = handle(async () => { const file = await readJSON(field('upload')); if (file) apply(file, '已导入录像'); });
 field('save').onclick = () => download('foil-bout.json', JSON.stringify(bout.record, null, 2), 'application/json');
 apply(fresh(), '选一个动作开始');
+mountCertifiedDemo();
