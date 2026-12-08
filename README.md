@@ -28,3 +28,9 @@ npm run workflow -- all
 ```
 
 该命令以随仓样例核对当前领域工作流。完整测试套件暂缓。
+
+断录复赛的证据枚举、终局冲突、馆员签开剑、封档补证与断点重演由独立模块承担，说明见 [`src/recovery/RECOVERY.md`](src/recovery/RECOVERY.md)：
+
+```sh
+npm run recovery -- all
+```
