@@ -52,6 +52,14 @@
     {
       "workflow_id": "replay",
       "command": "npm run workflow -- replay"
+    },
+    {
+      "workflow_id": "coin",
+      "command": "npm run workflow -- coin"
+    },
+    {
+      "workflow_id": "coinMirror",
+      "command": "npm run workflow -- coinMirror"
     }
   ]
 }

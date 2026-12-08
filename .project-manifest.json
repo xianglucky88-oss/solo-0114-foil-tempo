@@ -93,7 +93,8 @@
       ],
       "dependencies": [
         "src/match/rules.js",
-        "src/match/options.js"
+        "src/match/options.js",
+        "src/match/coin.js"
       ]
     },
     {
@@ -118,6 +119,7 @@
         "src/match/options.js",
         "src/match/energy.js",
         "src/piste/movement.js",
+        "src/match/coin.js",
         "src/piste/target.js",
         "src/exchange/attack.js",
         "src/exchange/parry.js",
@@ -141,6 +143,26 @@
         "TOUCH"
       ],
       "dependencies": []
+    },
+    {
+      "id": "coin",
+      "path": "src/match/coin.js",
+      "entry_points": [
+        "normalizeCoinConfig",
+        "createCoinRuntime",
+        "priorityForBeat",
+        "enumerateCoinPaths",
+        "selectCoinCandidate",
+        "resolveCoinBeat",
+        "settleCoinBeat",
+        "coinFinish",
+        "mirrorCoinConfig",
+        "mirrorCoinState"
+      ],
+      "dependencies": [
+        "src/match/actions.js",
+        "src/match/rules.js"
+      ]
     },
     {
       "id": "clock",
@@ -463,6 +485,42 @@
       "success": "相同回合输入重放成相同分数",
       "failure": "随机采样依赖宿主或当前选择",
       "verification": "npm run workflow -- replay"
+    },
+    {
+      "id": "coin",
+      "name": "夺币关路径与门费",
+      "entry": "夺币配置经 initial/round 同一生产入口复核",
+      "steps": [
+        "查看 `src/match/coin.js` 的 normalizeCoinConfig 与 resolveCoinBeat",
+        "查看 `src/match/coin.js` 的枚举、比例排序和优先权交替",
+        "查看 `src/match/round.js` 的夺币路径接入花剑判灯",
+        "查看 `src/training/transcript.js` 的 version 2 录像重放"
+      ],
+      "module_ids": [
+        "coin",
+        "round",
+        "initial",
+        "transcript"
+      ],
+      "success": "时格路径按完成比例选优，首次抵达拾币，跨门扣开拍已有币，灯分与夺币分分别记录",
+      "failure": "到门收费、当拍新币可立即支付、忽略最小间距、花费抵消累计拾币或改写旧录像",
+      "verification": "npm run workflow -- coin"
+    },
+    {
+      "id": "coinMirror",
+      "name": "夺币镜像一致性",
+      "entry": "门、币、初始位置和优先权一同镜像后复核",
+      "steps": [
+        "查看 `src/match/coin.js` 的 compareCoinCandidates",
+        "查看 `src/match/coin.js` 的 mirrorCoinConfig 与 mirrorCoinState",
+        "运行 `npm run workflow -- coinMirror`"
+      ],
+      "module_ids": [
+        "coin"
+      ],
+      "success": "镜像配置得到镜像的比例、终点、时格经过、跨门和拾币结果",
+      "failure": "最终并列路径依赖数组顺序或镜像优先权未同步翻转",
+      "verification": "npm run workflow -- coinMirror"
     }
   ],
   "complexity": {

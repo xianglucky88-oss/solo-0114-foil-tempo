@@ -1,7 +1,21 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>剑道时机</title><link rel="stylesheet" href="/web/common/base.css"><link rel="stylesheet" href="/web/foil.css"><main>
-<header><h1>剑道时机</h1><p>选择步法与剑线，和训练对手逐拍交锋。</p></header>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>剑道时机 · 夺币关</title><link rel="stylesheet" href="/web/common/base.css"><link rel="stylesheet" href="/web/foil.css"><main>
+<header><h1>剑道时机</h1><p>选择步法与剑线，和训练对手逐拍交锋；夺币关在中点门线与金币上增加时格路径、门费和累计拾币胜负。</p></header>
 <section id="scoreboard" aria-label="比分"></section><section class="piste panel" aria-label="剑道"><div id="piste"></div><p id="verdict"></p></section>
-<div class="controls"><label>剑线 <select id="line"><option value="high">高线</option><option value="low">低线</option></select></label><div id="actions" class="controls" aria-label="动作"></div></div>
+<div class="controls">
+  <label>关卡 <select id="mode"><option value="classic">普通花剑</option><option value="coin">夺币关</option></select></label>
+  <label>剑线 <select id="line"><option value="high">高线</option><option value="low">低线</option></select></label>
+  <div id="actions" class="controls" aria-label="动作"></div>
+</div>
+<div id="coinSettings" class="coin-settings controls" hidden>
+  <label>每拍时格 <input id="coinCells" type="number" min="1" max="24" step="1" value="4"></label>
+  <label>开放时格 <input id="coinOpen" class="open-input" type="text" value="1,2,3,4" aria-label="各门开放时格，逗号分隔"></label>
+  <label>赛时拍数 <input id="coinTicks" type="number" min="8" max="180" step="1" value="12"></label>
+  <label>我方钱包 <input id="wallet0" type="number" min="0" max="99" step="1" value="2"></label>
+  <label>对手钱包 <input id="wallet1" type="number" min="0" max="99" step="1" value="2"></label>
+  <label>拾币目标 <input id="coinTarget" type="number" min="1" max="99" step="1" value="1"></label>
+  <label>开局优先权 <select id="coinPriority"><option value="0">我方</option><option value="1">对手</option></select></label>
+  <small class="coin-hint">门线与一次性金币位于两开剑位中点 7；开放时格按每拍第 1 至 N 格编号。跨门扣除开拍已有的币，当拍拾得的币下一拍可用。</small>
+</div>
 <p id="notice" role="status"></p>
-<section class="panel"><h2>交锋记录</h2><div class="controls"><button id="new">重新开场</button><button id="demo">演示录像</button><label>载入录像 <input id="upload" type="file" accept=".json,application/json"></label><button id="save">下载录像</button></div><div id="log" class="scroll"></div></section>
+<section class="panel"><h2>交锋记录</h2><div class="controls"><button id="new">重新开场</button><button id="demo">普通演示录像</button><button id="coinDemo">夺币演示</button><label>载入录像 <input id="upload" type="file" accept=".json,application/json"></label><button id="save">下载录像</button></div><div id="log" class="scroll"></div></section>
 </main><script type="module" src="/web/app.js"></script></html>

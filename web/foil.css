@@ -1,6 +1,20 @@
 :root { --page: #162432; --surface: #203346; --text: #eff7fc; --accent: #a5dfec; --on-accent: #172533; --border: #567086; --error: #ffadb1; --focus: #b6edfc; }
 #scoreboard { display: flex; justify-content: space-between; gap: 14px; font-size: clamp(18px, 4vw, 30px); margin: 22px 0 10px; }
-#piste { position: relative; height: 84px; margin: 20px 24px 12px; border-block: 3px solid #7896aa; background: repeating-linear-gradient(90deg,#3d5567 0 1px,transparent 1px calc(100% / 14)); }
-.fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; }
+#piste { position: relative; height: 84px; margin: 20px 24px 12px; border-block: 3px solid #7896aa; background: repeating-linear-gradient(90deg,#3d5567 0 1px,transparent 1px calc(100% / 14)); overflow: hidden; }
+.fencer { position: absolute; width: 36px; height: 36px; margin-left: -18px; top: 22px; display: grid; place-items: center; border-radius: 50%; color: #142230; font-weight: 800; z-index: 4; }
 .fencer.self { background: #a5dfec; }.fencer.rival { background: #ffd294; }
 #verdict { margin: 10px 0 0; text-align: center; min-height: 26px; }
+#scoreboard { flex-wrap: wrap; row-gap: 8px; }
+#scoreboard small { display: block; margin-top: 3px; font-size: .52em; font-weight: 500; opacity: .88; }
+[hidden] { display: none !important; }
+.coin-settings { padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: rgba(255,255,255,.045); }
+.coin-settings .coin-hint { flex-basis: 100%; color: var(--text); opacity: .82; }
+.coin-settings .open-input { width: 10.5rem; }
+.gate-line { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed #7ef0d4; opacity: .92; z-index: 1; pointer-events: none; }
+.coin-marker { position: absolute; top: 2px; width: 24px; height: 18px; margin-left: -12px; display: grid; place-items: center; border-radius: 9px; background: #ffd75e; color: #5a3b00; font-size: 11px; font-weight: 800; z-index: 3; box-shadow: 0 0 0 2px rgba(255,215,94,.22); pointer-events: none; }
+.coin-marker.coin-taken-0 { background: #a5dfec; color: #142230; box-shadow: 0 0 0 2px rgba(165,223,236,.2); }
+.coin-marker.coin-taken-1 { background: #ffd294; color: #142230; box-shadow: 0 0 0 2px rgba(255,210,148,.2); }
+.trace-dot { position: absolute; top: 70px; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; z-index: 2; opacity: .78; pointer-events: none; }
+.trace-dot.trace-self { background: #a5dfec; }
+.trace-dot.trace-rival { background: #ffd294; }
+
