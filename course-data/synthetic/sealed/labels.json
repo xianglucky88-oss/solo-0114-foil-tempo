@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "seal-pos-s1-tick5",
+      "label": {
+        "kind": "positive",
+        "side": 1,
+        "tick": 5
+      },
+      "note": "留验正例：格挡交换重置 s1 一次；两次拒招退步（各由 s0 进步贴住、拍末 d=3）不推进；第五拍 s1 格挡累计到 K"
+    },
+    {
+      "id": "seal-pos-s0-tick3-late-window",
+      "label": {
+        "kind": "positive",
+        "side": 0,
+        "tick": 3
+      },
+      "note": "留验正例：两拍逼近后第三拍 s0 仅做格挡即达 K；s1 同拍攻击被挡重置"
+    },
+    {
+      "id": "seal-pos-mutual-tick3",
+      "label": {
+        "kind": "positive",
+        "side": 1,
+        "tick": 3
+      },
+      "note": "留验双方同拍：标注 s1；首拍 d=3 在界内，随后两拍整备使双方到 K"
+    },
+    {
+      "id": "seal-neg-n1-riposte-ish",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "留验负例：弓步/刺击与格挡交替，每次攻击都有真实机会并中断攻击者"
+    },
+    {
+      "id": "seal-neg-n2-whiff-then-attack",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "留验负例：一次空挥累计一拍，下一拍即被挡攻击重置，计数永不达 K"
+    },
+    {
+      "id": "seal-neg-n3-official-lamp-end",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "留验负例：前四拍格挡交替把双方计数压在 K 下，第五拍 s0 有效刺击直接亮灯停表（灯优先，不计消极）"
+    }
+  ]
+}

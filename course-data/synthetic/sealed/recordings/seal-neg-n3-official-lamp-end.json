@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "id": "seal-neg-n3-official-lamp-end",
+  "config": {
+    "seed": 20260207,
+    "ticks": 60,
+    "goal": 5
+  },
+  "note": "留验负例：前四拍格挡交替把双方计数压在 K 下，第五拍 s0 有效刺击直接亮灯停表（灯优先，不计消极）",
+  "beats": [
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "advance",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "parry",
+          "line": "high"
+        },
+        {
+          "kind": "thrust",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "recover",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "recover",
+          "line": "high"
+        }
+      ]
+    }
+  ]
+}

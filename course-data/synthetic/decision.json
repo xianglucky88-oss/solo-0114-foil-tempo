@@ -1,0 +1,1076 @@
+{
+  "generatedAt": "2026-12-08T08:39:51.162Z",
+  "status": "adopted",
+  "adopted": true,
+  "threshold": {
+    "distance": 3,
+    "beats": 3,
+    "key": "D3/K3"
+  },
+  "limits": {
+    "maxFalseStopEvents": 0,
+    "maxMissedLabels": 0,
+    "maxTimingErrorTicks": 0,
+    "maxSideErrors": 0
+  },
+  "public": {
+    "metrics": {
+      "recordings": 8,
+      "positive": 5,
+      "negative": 3,
+      "falseStopEvents": 0,
+      "falseStopRecordings": 0,
+      "missedLabels": 0,
+      "sideErrors": 0,
+      "matched": 5,
+      "early": 0,
+      "late": 0,
+      "maxTimingErrorTicks": 0
+    }
+  },
+  "sealed": {
+    "recordings": 6,
+    "positive": 3,
+    "negative": 3,
+    "falseStopEvents": 0,
+    "falseStopRecordings": 0,
+    "missedLabels": 0,
+    "sideErrors": 0,
+    "matched": 3,
+    "early": 0,
+    "late": 0,
+    "maxTimingErrorTicks": 0
+  },
+  "gate": {
+    "ok": true,
+    "checks": {
+      "falseStopEvents": {
+        "value": 0,
+        "limit": 0
+      },
+      "missedLabels": {
+        "value": 0,
+        "limit": 0
+      },
+      "maxTimingErrorTicks": {
+        "value": 0,
+        "limit": 0
+      },
+      "sideErrors": {
+        "value": 0,
+        "limit": 0
+      }
+    }
+  },
+  "feasibleCandidates": [
+    {
+      "distance": 3,
+      "beats": 3
+    },
+    {
+      "distance": 3.2,
+      "beats": 3
+    },
+    {
+      "distance": 3.4,
+      "beats": 3
+    },
+    {
+      "distance": 3.6,
+      "beats": 3
+    }
+  ],
+  "gridTable": [
+    {
+      "candidate": {
+        "distance": 2.2,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 2,
+        "falseStopRecordings": 2,
+        "missedLabels": 2,
+        "sideErrors": 0,
+        "matched": 3,
+        "early": 3,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.2,
+        "beats": 3
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 4,
+        "sideErrors": 0,
+        "matched": 1,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.2,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.2,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.2,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.4,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 2,
+        "falseStopRecordings": 2,
+        "missedLabels": 2,
+        "sideErrors": 0,
+        "matched": 3,
+        "early": 3,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.4,
+        "beats": 3
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 4,
+        "sideErrors": 0,
+        "matched": 1,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.4,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.4,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.4,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.6,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 2,
+        "falseStopRecordings": 2,
+        "missedLabels": 2,
+        "sideErrors": 0,
+        "matched": 3,
+        "early": 3,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.6,
+        "beats": 3
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 4,
+        "sideErrors": 0,
+        "matched": 1,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.6,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.6,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.6,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.8,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 2,
+        "falseStopRecordings": 2,
+        "missedLabels": 2,
+        "sideErrors": 0,
+        "matched": 3,
+        "early": 3,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.8,
+        "beats": 3
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 4,
+        "sideErrors": 0,
+        "matched": 1,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.8,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.8,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 2.8,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 4,
+        "falseStopRecordings": 3,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 5,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3,
+        "beats": 3
+      },
+      "feasible": true,
+      "errors": 0,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.2,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 4,
+        "falseStopRecordings": 3,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 5,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.2,
+        "beats": 3
+      },
+      "feasible": true,
+      "errors": 0,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.2,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.2,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.2,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.4,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 4,
+        "falseStopRecordings": 3,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 5,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.4,
+        "beats": 3
+      },
+      "feasible": true,
+      "errors": 0,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.4,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.4,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.4,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.6,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 4,
+        "falseStopRecordings": 3,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 5,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.6,
+        "beats": 3
+      },
+      "feasible": true,
+      "errors": 0,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.6,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.6,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 3.6,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 4,
+        "beats": 2
+      },
+      "feasible": false,
+      "errors": 4,
+      "maxTimingErrorTicks": 2,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 4,
+        "falseStopRecordings": 3,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 5,
+        "late": 0,
+        "maxTimingErrorTicks": 2
+      }
+    },
+    {
+      "candidate": {
+        "distance": 4,
+        "beats": 3
+      },
+      "feasible": false,
+      "errors": 1,
+      "maxTimingErrorTicks": 1,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 1,
+        "falseStopRecordings": 1,
+        "missedLabels": 0,
+        "sideErrors": 0,
+        "matched": 5,
+        "early": 2,
+        "late": 0,
+        "maxTimingErrorTicks": 1
+      }
+    },
+    {
+      "candidate": {
+        "distance": 4,
+        "beats": 4
+      },
+      "feasible": false,
+      "errors": 3,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 3,
+        "sideErrors": 0,
+        "matched": 2,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 4,
+        "beats": 5
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    },
+    {
+      "candidate": {
+        "distance": 4,
+        "beats": 6
+      },
+      "feasible": false,
+      "errors": 5,
+      "maxTimingErrorTicks": 0,
+      "publicMetrics": {
+        "recordings": 8,
+        "positive": 5,
+        "negative": 3,
+        "falseStopEvents": 0,
+        "falseStopRecordings": 0,
+        "missedLabels": 5,
+        "sideErrors": 0,
+        "matched": 0,
+        "early": 0,
+        "late": 0,
+        "maxTimingErrorTicks": 0
+      }
+    }
+  ],
+  "note": "校对与留验均合限，可在课程配置中启用该门槛；原赛制与旧录像不受影响。"
+}

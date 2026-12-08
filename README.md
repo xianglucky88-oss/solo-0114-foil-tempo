@@ -28,3 +28,21 @@ npm run workflow -- all
 ```
 
 该命令以随仓样例核对当前领域工作流。完整测试套件暂缓。
+
+## 主动交锋课（可选课程层）
+
+`src/course/` 在不改动原赛制的前提下实现消极停表门槛（允许交锋距离 D × 连续观望拍数 K）、
+两人独立观望计数、初犯警告/单方再犯送分/双方同拍再犯不送分、教练招式与剑线限制（强制留
+整备）、确定性两拍 minimax 陪练，以及 `version:2` 课目录像重演；旧 `version:1` 录像照旧。
+
+```sh
+npm test                 # 课程规则与重演一致性测试（23 项）
+npm run course:audit     # 审计 course-data/{public,sealed} 真实材料槽
+npm run course:calibrate # 公开校对选型 + 封存留验一次性复核，写 course-decision.json
+npm run course:synthetic # 合成自检语料端到端验证（非真实选型）
+```
+
+题面所述公开标注录像与封存留验组在本交付环境中未提供，故正式决策为
+`insufficient-materials`：**课程门槛不启用，沿用原赛制**；材料 schema、指标口径、
+选型/留验规则与完整结论见 `COURSE_REPORT.md` 与 `course-data/README.md`。
+页面勾选「启用课程门槛」即可在材料/门槛确定后进入课程模式（默认关闭，原页面行为不变）。

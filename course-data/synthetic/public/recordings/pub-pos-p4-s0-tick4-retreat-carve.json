@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "id": "pub-pos-p4-s0-tick4-retreat-carve",
+  "config": {
+    "seed": 20260104,
+    "ticks": 60,
+    "goal": 5
+  },
+  "note": "第三拍 s0 拒招退步（不推进）；s1 刺击仅因 s0 退避落空，按真实机会中断 s1；s0 第四拍整备停表",
+  "beats": [
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "advance",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "recover",
+          "line": "high"
+        },
+        {
+          "kind": "recover",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "retreat",
+          "line": "high"
+        },
+        {
+          "kind": "thrust",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "recover",
+          "line": "high"
+        },
+        {
+          "kind": "recover",
+          "line": "high"
+        }
+      ]
+    }
+  ]
+}

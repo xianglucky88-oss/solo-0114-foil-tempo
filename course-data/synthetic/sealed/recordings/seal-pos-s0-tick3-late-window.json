@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "id": "seal-pos-s0-tick3-late-window",
+  "config": {
+    "seed": 20260203,
+    "ticks": 60,
+    "goal": 5
+  },
+  "note": "留验正例：两拍逼近后第三拍 s0 仅做格挡即达 K；s1 同拍攻击被挡重置",
+  "beats": [
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "low"
+        },
+        {
+          "kind": "advance",
+          "line": "low"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "low"
+        },
+        {
+          "kind": "recover",
+          "line": "low"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "parry",
+          "line": "low"
+        },
+        {
+          "kind": "thrust",
+          "line": "low"
+        }
+      ]
+    }
+  ]
+}

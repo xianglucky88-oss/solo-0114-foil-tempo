@@ -1,6 +1,24 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>剑道时机</title><link rel="stylesheet" href="/web/common/base.css"><link rel="stylesheet" href="/web/foil.css"><main>
-<header><h1>剑道时机</h1><p>选择步法与剑线，和训练对手逐拍交锋。</p></header>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>剑道时机 · 主动交锋课</title><link rel="stylesheet" href="/web/common/base.css"><link rel="stylesheet" href="/web/foil.css"><main>
+<header><h1>剑道时机 · 主动交锋课</h1><p>选择步法与剑线，和训练对手逐拍交锋；课程模式按公开校对选出的距离/观望门槛裁决消极。</p></header>
 <section id="scoreboard" aria-label="比分"></section><section class="piste panel" aria-label="剑道"><div id="piste"></div><p id="verdict"></p></section>
+<section class="panel course-panel" aria-label="主动交锋课设置">
+<h2>主动交锋课门槛与教练限制</h2>
+<div class="controls">
+<label><input id="course-mode" type="checkbox"> 启用课程门槛（消极停表）</label>
+<label>允许交锋距离 D
+<select id="course-distance" aria-label="允许交锋距离"></select></label>
+<label>连续观望拍数 K
+<select id="course-beats" aria-label="连续观望拍数"></select></label>
+<button id="course-restart" type="button">按当前设置重开课程</button>
+</div>
+<fieldset><legend>教练限制学员招式与剑线（全部勾选＝未限制；整备 recover 始终保留）</legend>
+<div class="controls" id="course-kinds"></div>
+<div class="controls"><span>剑线：</span>
+<label><input id="course-line-high" type="checkbox" checked> 高线</label>
+<label><input id="course-line-low" type="checkbox" checked> 低线</label>
+</div></fieldset>
+<p id="course-hud" class="course-hud" aria-live="polite">课程未启用：当前为原赛制。</p>
+</section>
 <div class="controls"><label>剑线 <select id="line"><option value="high">高线</option><option value="low">低线</option></select></label><div id="actions" class="controls" aria-label="动作"></div></div>
 <p id="notice" role="status"></p>
 <section class="panel"><h2>交锋记录</h2><div class="controls"><button id="new">重新开场</button><button id="demo">演示录像</button><label>载入录像 <input id="upload" type="file" accept=".json,application/json"></label><button id="save">下载录像</button></div><div id="log" class="scroll"></div></section>

@@ -9,6 +9,10 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "workflow": "node tools/workflow.js"
+    "workflow": "node tools/workflow.js",
+    "test": "node --test test/*.test.js",
+    "course:audit": "node tools/course-calibrate.js audit",
+    "course:calibrate": "node tools/course-calibrate.js run",
+    "course:synthetic": "node tools/course-make-synthetic.js && node tools/course-calibrate.js run --public course-data/synthetic/public --sealed course-data/synthetic/sealed --limits course-data/synthetic/limits.json --out course-data/synthetic/decision.json"
   }
 }

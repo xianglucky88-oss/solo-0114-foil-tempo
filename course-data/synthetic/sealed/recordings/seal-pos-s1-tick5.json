@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "id": "seal-pos-s1-tick5",
+  "config": {
+    "seed": 20260202,
+    "ticks": 60,
+    "goal": 5
+  },
+  "note": "留验正例：格挡交换重置 s1 一次；两次拒招退步（各由 s0 进步贴住、拍末 d=3）不推进；第五拍 s1 格挡累计到 K",
+  "beats": [
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "recover",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "retreat",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "retreat",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    }
+  ]
+}

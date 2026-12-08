@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "pub-pos-p1-s0-tick3",
+      "label": {
+        "kind": "positive",
+        "side": 0,
+        "tick": 3
+      },
+      "note": "s0 连续观望三拍（进步/整备/格挡）；s1 第三拍刺击被 s0 同线格挡，攻击中断 s1 计数"
+    },
+    {
+      "id": "pub-pos-p2-s1-tick4",
+      "label": {
+        "kind": "positive",
+        "side": 1,
+        "tick": 4
+      },
+      "note": "s1 计数中含一次拒招退步（不推进），第四拍整备凑满 K；s0 第二拍刺击被挡中断"
+    },
+    {
+      "id": "pub-pos-p3-s0-tick4-whiff",
+      "label": {
+        "kind": "positive",
+        "side": 0,
+        "tick": 4
+      },
+      "note": "开局拍末超距清计数；s0 一次空挥（counter 够不到 d=3）不算主动，第四拍累计到 K"
+    },
+    {
+      "id": "pub-pos-p4-s0-tick4-retreat-carve",
+      "label": {
+        "kind": "positive",
+        "side": 0,
+        "tick": 4
+      },
+      "note": "第三拍 s0 拒招退步（不推进）；s1 刺击仅因 s0 退避落空，按真实机会中断 s1；s0 第四拍整备停表"
+    },
+    {
+      "id": "pub-pos-p6-mutual-tick4",
+      "label": {
+        "kind": "positive",
+        "side": 0,
+        "tick": 4
+      },
+      "note": "双方同拍凑满 K（互停）；标注责任选手取 s0，事件 sides 应同时含 0 与 1"
+    },
+    {
+      "id": "pub-neg-n1-parry-chain",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "连续格挡-刺击交换，攻击方每次真实机会被挡仍中断，双方计数始终低于 K"
+    },
+    {
+      "id": "pub-neg-n2-distance-breaks",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "多次拍末超距中断清计数；仅中段两拍间距 2，随后双退步再次超距"
+    },
+    {
+      "id": "pub-neg-n3-distance-and-exchange",
+      "label": {
+        "kind": "negative"
+      },
+      "note": "观望两拍后双退步超距清计数，再两拍逼近，末拍双退步再次超距；计数始终低于 K"
+    }
+  ]
+}

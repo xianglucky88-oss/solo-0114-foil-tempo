@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "id": "pub-neg-n1-parry-chain",
+  "config": {
+    "seed": 20260106,
+    "ticks": 60,
+    "goal": 5
+  },
+  "note": "连续格挡-刺击交换，攻击方每次真实机会被挡仍中断，双方计数始终低于 K",
+  "beats": [
+    {
+      "intents": [
+        {
+          "kind": "advance",
+          "line": "high"
+        },
+        {
+          "kind": "advance",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "parry",
+          "line": "high"
+        },
+        {
+          "kind": "thrust",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "parry",
+          "line": "high"
+        },
+        {
+          "kind": "thrust",
+          "line": "high"
+        }
+      ]
+    },
+    {
+      "intents": [
+        {
+          "kind": "thrust",
+          "line": "high"
+        },
+        {
+          "kind": "parry",
+          "line": "high"
+        }
+      ]
+    }
+  ]
+}

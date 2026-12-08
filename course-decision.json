@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-08T08:35:14.603Z",
+  "command": "run",
+  "status": "insufficient-materials",
+  "rule": "材料不足，沿用原赛制",
+  "packs": {
+    "public": {
+      "dir": "/workspace/course-data/public",
+      "present": true,
+      "ready": false,
+      "reason": "缺少 labels.json"
+    },
+    "sealed": {
+      "dir": "/workspace/course-data/sealed",
+      "present": true,
+      "ready": false,
+      "reason": "缺少 labels.json"
+    }
+  }
+}
