@@ -9,6 +9,9 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "workflow": "node tools/workflow.js"
+    "workflow": "node tools/workflow.js",
+    "relay:test": "node relay/selftest.js",
+    "relay:check": "node relay/relay-cli.js check",
+    "relay:replay": "node relay/relay-cli.js replay"
   }
 }

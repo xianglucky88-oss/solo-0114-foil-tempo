@@ -1,0 +1,21 @@
+{
+  "teams": {
+    "0": ["L", "bench"],
+    "1": ["R"]
+  },
+  "actions": {
+    "0": ["advance", "retreat", "recover"],
+    "1": ["advance", "retreat", "recover"]
+  },
+  "legs": [
+    { "pair": ["L", "R"], "cap": 1, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 2, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 3, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 4, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 5, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 6, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 7, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 8, "ticks": 2 },
+    { "pair": ["L", "R"], "cap": 9, "ticks": 2 }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teams": {
+    "0": ["左"],
+    "1": ["右"]
+  },
+  "actions": {
+    "0": ["advance", "retreat", "recover"],
+    "1": ["advance", "retreat", "recover"]
+  },
+  "legs": [
+    { "pair": ["左", "右"], "cap": 1, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 2, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 3, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 4, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 5, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 6, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 7, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 8, "ticks": 2 },
+    { "pair": ["左", "右"], "cap": 9, "ticks": 2 }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teams": {
+    "0": ["红队-甲", "红队-乙"],
+    "1": ["蓝队-甲", "蓝队-乙"]
+  },
+  "actions": {
+    "0": ["advance", "retreat", "thrust", "parry", "recover"],
+    "1": ["advance", "retreat", "thrust", "parry", "recover"]
+  },
+  "legs": [
+    { "pair": ["红队-甲", "蓝队-甲"], "cap": 1, "ticks": 2 },
+    { "pair": ["红队-乙", "蓝队-乙"], "cap": 2, "ticks": 2 },
+    { "pair": ["红队-甲", "蓝队-乙"], "cap": 3, "ticks": 2 },
+    { "pair": ["红队-乙", "蓝队-甲"], "cap": 4, "ticks": 2 },
+    { "pair": ["红队-甲", "蓝队-甲"], "cap": 5, "ticks": 2 },
+    { "pair": ["红队-乙", "蓝队-乙"], "cap": 6, "ticks": 2 },
+    { "pair": ["红队-甲", "蓝队-甲"], "cap": 7, "ticks": 2 },
+    { "pair": ["红队-乙", "蓝队-乙"], "cap": 8, "ticks": 2 },
+    { "pair": ["红队-甲", "蓝队-甲"], "cap": 9, "ticks": 2 }
+  ]
+}
